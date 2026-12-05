@@ -1,4 +1,4 @@
-#include "booking.c"
+#include "booking.h"
 #include <string.h>
 #include <time.h>
 
